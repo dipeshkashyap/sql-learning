@@ -42,6 +42,7 @@ Learn SQL from beginner to job-ready level through:
 
 ## 📂 Repository Structure
 
+```text
 sql-learning/
 │
 ├── 01-basics/
@@ -55,7 +56,8 @@ sql-learning/
 ├── 09-python-sql/
 ├── 10-mini-projects/
 │
-└── README.md
+└── README.md 
+```
 
 ## 🚀 Progress
 
